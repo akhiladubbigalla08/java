@@ -1,0 +1,16 @@
+import java.util.*;
+class reverse_words {
+    public static void  main (String[] args){
+        Scanner sc=new Scanner(System.in);
+        
+        String s=sc.nextLine();
+        String[] words=s.trim().split("\\S+");
+        for(int i=words.length-1;i>=0;i--){
+               System.out.println("rev"+words[i]+" ");
+        
+     
+    }
+    }
+}
+    
+
